@@ -1,0 +1,1 @@
+Model performance summary (Development/Validation): AUC (95% CI), Hosmer-Lemeshow, Brier score, calibration slope and intercept.

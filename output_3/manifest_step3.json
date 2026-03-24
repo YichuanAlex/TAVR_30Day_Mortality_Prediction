@@ -1,0 +1,14 @@
+{
+  "fig1_forest_AUC": "/Users/jiangzixi/Downloads/TAVR/output_3/fig1_forest_AUC.png",
+  "table1_subgroup_AUC": "/Users/jiangzixi/Downloads/TAVR/output_3/table1_subgroup_AUC.xlsx",
+  "fig2_ROC_subgroups": "fig2_ROC_*",
+  "fig2b_calibration_subgroups": "fig2b_calibration_*",
+  "table3_1y_performance": "/Users/jiangzixi/Downloads/TAVR/output_3/table3_1y_performance.xlsx",
+  "fig3_KM_1y_overall": "/Users/jiangzixi/Downloads/TAVR/output_3/fig3_KM_1y_overall.png",
+  "fig4_KM_subgroups_1y": "/Users/jiangzixi/Downloads/TAVR/output_3/fig4_KM_subgroups_1y.png",
+  "table4_subgroup_1y_death_rate_tertile": "/Users/jiangzixi/Downloads/TAVR/output_3/table4_subgroup_1y_death_rate_tertile.xlsx",
+  "table4_subgroup_1y_cindex": "/Users/jiangzixi/Downloads/TAVR/output_3/table4_subgroup_1y_cindex.xlsx",
+  "fig9_1year_dca": "/Users/jiangzixi/Downloads/TAVR/output_3/fig9_1year_dca.png",
+  "table5_1year_dca": "/Users/jiangzixi/Downloads/TAVR/output_3/table5_1year_dca.xlsx",
+  "fig4_forest_1y_cindex": "/Users/jiangzixi/Downloads/TAVR/output_3/fig4_forest_1y_cindex.png"
+}

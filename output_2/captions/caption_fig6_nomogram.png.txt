@@ -1,0 +1,1 @@
+Nomogram of final model (multi-scale) with C-index annotation

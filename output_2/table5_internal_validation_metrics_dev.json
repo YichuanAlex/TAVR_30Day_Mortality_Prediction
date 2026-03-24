@@ -1,0 +1,16 @@
+{
+  "AUC": 0.9624653739612188,
+  "AUC_95CI": [
+    0.9345188247854407,
+    0.9860170175196021
+  ],
+  "HL_stat": 2.057879907337543,
+  "HL_p": 0.979185849145777,
+  "Brier_dev": 0.016048996194171484,
+  "Bootstrap_optimism_AUC": 0.007503298780660697,
+  "Bootstrap_corrected_AUC": 0.9584042243767312,
+  "Apparent_calibration_slope": 0.8972339030021721,
+  "Bootstrap_corrected_calibration_slope": 0.8972339030021721,
+  "Apparent_calibration_intercept": -0.15159008166201124,
+  "Bootstrap_corrected_calibration_intercept": -0.15159008166201124
+}

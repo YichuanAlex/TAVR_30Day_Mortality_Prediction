@@ -1,0 +1,34 @@
+{
+  "final_vars": [
+    "age",
+    "BMI",
+    "ef",
+    "lvidd",
+    "egfr",
+    "albumin",
+    "crp",
+    "ntprobnp",
+    "lca_height",
+    "rca_height"
+  ],
+  "coeffs": {
+    "age": 0.423932285034619,
+    "BMI": -0.023507373030957013,
+    "ef": 0.021024714541668023,
+    "lvidd": 0.036863876396001805,
+    "egfr": -0.01790066423295518,
+    "albumin": 0.11014461653747362,
+    "crp": -0.012216573103769446,
+    "ntprobnp": -0.11392469691903889,
+    "lca_height": -0.18104124839293287,
+    "rca_height": -0.035563568333185934
+  },
+  "intercept": -40.377642902430864,
+  "cont_for_scale": [],
+  "scaler_mean": {},
+  "scaler_scale": {},
+  "log_vars": [
+    "crp",
+    "ntprobnp"
+  ]
+}

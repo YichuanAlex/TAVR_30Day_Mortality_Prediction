@@ -1,0 +1,1 @@
+One-year performance: includes C-index, AUC@365 days, pairwise & overall log-rank P with Bonferroni correction; tertiles by Step2 30-day predicted probability (global P33/P67)

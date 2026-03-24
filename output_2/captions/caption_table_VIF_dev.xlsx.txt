@@ -1,0 +1,1 @@
+Variance inflation factors of final model variables (development set)

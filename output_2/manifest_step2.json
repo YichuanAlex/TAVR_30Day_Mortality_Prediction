@@ -1,0 +1,23 @@
+{
+  "table1_step2_overall_baseline": "/Users/jiangzixi/Downloads/TAVR/output_2/table1_step2_overall_baseline.xlsx",
+  "table1_step2_dev_baseline": "/Users/jiangzixi/Downloads/TAVR/output_2/table1_step2_development_baseline.xlsx",
+  "table1_step2_val_baseline": "/Users/jiangzixi/Downloads/TAVR/output_2/table1_step2_validation_baseline.xlsx",
+  "table_missing_pattern": "/Users/jiangzixi/Downloads/TAVR/output_2/table_missing_pattern.xlsx",
+  "table_rcs_nonlinearity": "/Users/jiangzixi/Downloads/TAVR/output_2/table_rcs_nonlinearity.xlsx",
+  "table2_univariate_logistic_dev": "/Users/jiangzixi/Downloads/TAVR/output_2/table2_univariate_logistic_dev.xlsx",
+  "table3_LASSO_selected_variables_dev": "/Users/jiangzixi/Downloads/TAVR/output_2/table3_LASSO_selected_variables_dev.xlsx",
+  "fig2_LASSO_CV_curve": "/Users/jiangzixi/Downloads/TAVR/output_2/fig2_LASSO_CV_curve.png",
+  "fig3_LASSO_coeff_paths": "/Users/jiangzixi/Downloads/TAVR/output_2/fig3_LASSO_coeff_paths.png",
+  "table4_final_model_logistic_dev": "/Users/jiangzixi/Downloads/TAVR/output_2/table4_final_model_logistic_dev.xlsx",
+  "table_VIF_dev": "/Users/jiangzixi/Downloads/TAVR/output_2/table_VIF_dev.xlsx",
+  "fig4_ROC_final_model_dev": "/Users/jiangzixi/Downloads/TAVR/output_2/fig4_ROC_final_model_dev.png",
+  "fig5_calibration_final_model_dev": "/Users/jiangzixi/Downloads/TAVR/output_2/fig5_calibration_final_model_dev.png",
+  "fig4_ROC_final_model_val": "/Users/jiangzixi/Downloads/TAVR/output_2/fig4_ROC_final_model_val.png",
+  "fig5_calibration_final_model_val": "/Users/jiangzixi/Downloads/TAVR/output_2/fig5_calibration_final_model_val.png",
+  "fig6_nomogram": "/Users/jiangzixi/Downloads/TAVR/output_2/fig6_nomogram.png",
+  "internal_validation_metrics_dev": "/Users/jiangzixi/Downloads/TAVR/output_2/table5_internal_validation_metrics_dev.json",
+  "final_model_meta": "/Users/jiangzixi/Downloads/TAVR/output_2/final_model_meta.json",
+  "table4b_model_auc_compare_val": "/Users/jiangzixi/Downloads/TAVR/output_2/table4b_model_auc_compare_val.xlsx",
+  "fig7_ROC_models_compare_val": "/Users/jiangzixi/Downloads/TAVR/output_2/fig7_ROC_models_compare_val.png",
+  "table7_model_compare_val_idi_nri": "/Users/jiangzixi/Downloads/TAVR/output_2/table7_model_compare_val_idi_nri.xlsx"
+}

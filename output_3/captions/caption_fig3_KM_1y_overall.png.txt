@@ -1,0 +1,1 @@
+Overall 1-year KM curves by predicted risk tertiles; P33=0.000276, P67=0.003676; Tertiles use global cut-offs from Step2 predicted 30-day death probability (not 1-year risk or linear predictor); Pairwise log-rank P: Low-Mid=0.9034, Low-High=0.0000, Mid-High=0.0000 (Bonferroni min=0.0000)

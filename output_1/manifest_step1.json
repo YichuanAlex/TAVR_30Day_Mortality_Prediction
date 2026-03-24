@@ -1,0 +1,16 @@
+{
+  "fields_summary": "/Users/jiangzixi/Downloads/TAVR/output_1/fields_summary.txt",
+  "table0_csv": "/Users/jiangzixi/Downloads/TAVR/output_1/table0_baseline.csv",
+  "table0_xlsx": "/Users/jiangzixi/Downloads/TAVR/output_1/table0_baseline.xlsx",
+  "table1_TVT_like": "/Users/jiangzixi/Downloads/TAVR/output_1/table1_TVT_like_multivariable_logistic.xlsx",
+  "fig1_ROC_TVT_like": "/Users/jiangzixi/Downloads/TAVR/output_1/fig1_ROC_TVT_like.png",
+  "table3_auc_bootstrap": "/Users/jiangzixi/Downloads/TAVR/output_1/table3_auc_bootstrap.xlsx",
+  "fig2_calibration_TVT_like": "/Users/jiangzixi/Downloads/TAVR/output_1/fig2_calibration_TVT_like.png",
+  "calibration_metrics": "/Users/jiangzixi/Downloads/TAVR/output_1/calibration_metrics.json",
+  "figS1_RCS_Age": "/Users/jiangzixi/Downloads/TAVR/output_1/figS1_RCS_Age.png",
+  "figS2_RCS_eGFR": "/Users/jiangzixi/Downloads/TAVR/output_1/figS2_RCS_eGFR.png",
+  "fig3_ROC_models_compare": "/Users/jiangzixi/Downloads/TAVR/output_1/fig3_ROC_models_compare.png",
+  "table4_model_auc_compare": "/Users/jiangzixi/Downloads/TAVR/output_1/table4_model_auc_compare.xlsx",
+  "sensitivity_inhospital_auc": "/Users/jiangzixi/Downloads/TAVR/output_1/sensitivity_inhospital_auc.xlsx",
+  "fig_inhospital_ROC_models_compare": "/Users/jiangzixi/Downloads/TAVR/output_1/fig_inhospital_ROC_models_compare.png"
+}

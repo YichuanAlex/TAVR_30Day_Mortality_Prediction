@@ -1,0 +1,1 @@
+Restricted cubic spline (Python statsmodels 0.14.6)

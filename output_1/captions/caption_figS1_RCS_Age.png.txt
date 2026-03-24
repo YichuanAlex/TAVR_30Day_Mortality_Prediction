@@ -1,0 +1,1 @@
+Restricted cubic spline for Age vs 30-day mortality probability

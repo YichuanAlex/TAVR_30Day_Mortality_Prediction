@@ -1,0 +1,1 @@
+Subgroup 1-year C-index with 95% CI; includes subgroup calibration slope and intercept

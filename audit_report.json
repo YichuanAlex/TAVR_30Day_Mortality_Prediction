@@ -1,0 +1,660 @@
+[
+  {
+    "dir": "/Users/jiangzixi/Downloads/TAVR/output_1",
+    "manifest": "/Users/jiangzixi/Downloads/TAVR/output_1/manifest_step1.json",
+    "files": [
+      {
+        "key": "fields_summary",
+        "path": "/Users/jiangzixi/Downloads/TAVR/output_1/fields_summary.txt",
+        "status": "ok",
+        "issues": []
+      },
+      {
+        "path": "/Users/jiangzixi/Downloads/TAVR/output_1/captions/caption_fields_summary.txt.txt",
+        "status": "ok"
+      },
+      {
+        "key": "table0_csv",
+        "path": "/Users/jiangzixi/Downloads/TAVR/output_1/table0_baseline.csv",
+        "status": "ok",
+        "issues": []
+      },
+      {
+        "path": "/Users/jiangzixi/Downloads/TAVR/output_1/captions/caption_table0_baseline.csv.txt",
+        "status": "ok"
+      },
+      {
+        "key": "table0_xlsx",
+        "path": "/Users/jiangzixi/Downloads/TAVR/output_1/table0_baseline.xlsx",
+        "status": "ok",
+        "issues": []
+      },
+      {
+        "path": "/Users/jiangzixi/Downloads/TAVR/output_1/captions/caption_table0_baseline.xlsx.txt",
+        "status": "ok"
+      },
+      {
+        "key": "table1_TVT_like",
+        "path": "/Users/jiangzixi/Downloads/TAVR/output_1/table1_TVT_like_multivariable_logistic.xlsx",
+        "status": "ok",
+        "issues": []
+      },
+      {
+        "path": "/Users/jiangzixi/Downloads/TAVR/output_1/captions/caption_table1_TVT_like_multivariable_logistic.xlsx.txt",
+        "status": "ok"
+      },
+      {
+        "key": "fig1_ROC_TVT_like",
+        "path": "/Users/jiangzixi/Downloads/TAVR/output_1/fig1_ROC_TVT_like.png",
+        "status": "ok",
+        "issues": []
+      },
+      {
+        "path": "/Users/jiangzixi/Downloads/TAVR/output_1/captions/caption_fig1_ROC_TVT_like.png.txt",
+        "status": "ok"
+      },
+      {
+        "key": "table3_auc_bootstrap",
+        "path": "/Users/jiangzixi/Downloads/TAVR/output_1/table3_auc_bootstrap.xlsx",
+        "status": "ok",
+        "issues": []
+      },
+      {
+        "path": "/Users/jiangzixi/Downloads/TAVR/output_1/captions/caption_table3_auc_bootstrap.xlsx.txt",
+        "status": "ok"
+      },
+      {
+        "key": "fig2_calibration_TVT_like",
+        "path": "/Users/jiangzixi/Downloads/TAVR/output_1/fig2_calibration_TVT_like.png",
+        "status": "ok",
+        "issues": []
+      },
+      {
+        "path": "/Users/jiangzixi/Downloads/TAVR/output_1/captions/caption_fig2_calibration_TVT_like.png.txt",
+        "status": "ok"
+      },
+      {
+        "key": "calibration_metrics",
+        "path": "/Users/jiangzixi/Downloads/TAVR/output_1/calibration_metrics.json",
+        "status": "ok",
+        "issues": []
+      },
+      {
+        "path": "/Users/jiangzixi/Downloads/TAVR/output_1/captions/caption_calibration_metrics.json.txt",
+        "status": "ok"
+      },
+      {
+        "key": "figS1_RCS_Age",
+        "path": "/Users/jiangzixi/Downloads/TAVR/output_1/figS1_RCS_Age.png",
+        "status": "ok",
+        "issues": []
+      },
+      {
+        "path": "/Users/jiangzixi/Downloads/TAVR/output_1/captions/caption_figS1_RCS_Age.png.txt",
+        "status": "ok"
+      },
+      {
+        "key": "figS2_RCS_eGFR",
+        "path": "/Users/jiangzixi/Downloads/TAVR/output_1/figS2_RCS_eGFR.png",
+        "status": "ok",
+        "issues": []
+      },
+      {
+        "path": "/Users/jiangzixi/Downloads/TAVR/output_1/captions/caption_figS2_RCS_eGFR.png.txt",
+        "status": "ok"
+      },
+      {
+        "key": "fig3_ROC_models_compare",
+        "path": "/Users/jiangzixi/Downloads/TAVR/output_1/fig3_ROC_models_compare.png",
+        "status": "ok",
+        "issues": []
+      },
+      {
+        "path": "/Users/jiangzixi/Downloads/TAVR/output_1/captions/caption_fig3_ROC_models_compare.png.txt",
+        "status": "ok"
+      },
+      {
+        "key": "table4_model_auc_compare",
+        "path": "/Users/jiangzixi/Downloads/TAVR/output_1/table4_model_auc_compare.xlsx",
+        "status": "ok",
+        "issues": []
+      },
+      {
+        "path": "/Users/jiangzixi/Downloads/TAVR/output_1/captions/caption_table4_model_auc_compare.xlsx.txt",
+        "status": "ok"
+      },
+      {
+        "key": "sensitivity_inhospital_auc",
+        "path": "/Users/jiangzixi/Downloads/TAVR/output_1/sensitivity_inhospital_auc.xlsx",
+        "status": "ok",
+        "issues": []
+      },
+      {
+        "path": "/Users/jiangzixi/Downloads/TAVR/output_1/captions/caption_sensitivity_inhospital_auc.xlsx.txt",
+        "status": "ok"
+      }
+    ]
+  },
+  {
+    "dir": "/Users/jiangzixi/Downloads/TAVR/output_2",
+    "manifest": "/Users/jiangzixi/Downloads/TAVR/output_2/manifest_step2.json",
+    "files": [
+      {
+        "key": "table1_step2_overall_baseline",
+        "path": "/Users/jiangzixi/Downloads/TAVR/output_2/table1_step2_overall_baseline.xlsx",
+        "status": "ok",
+        "issues": []
+      },
+      {
+        "path": "/Users/jiangzixi/Downloads/TAVR/output_2/captions/caption_table1_step2_overall_baseline.xlsx.txt",
+        "status": "ok"
+      },
+      {
+        "key": "table1_step2_dev_baseline",
+        "path": "/Users/jiangzixi/Downloads/TAVR/output_2/table1_step2_development_baseline.xlsx",
+        "status": "ok",
+        "issues": []
+      },
+      {
+        "path": "/Users/jiangzixi/Downloads/TAVR/output_2/captions/caption_table1_step2_development_baseline.xlsx.txt",
+        "status": "ok"
+      },
+      {
+        "key": "table1_step2_val_baseline",
+        "path": "/Users/jiangzixi/Downloads/TAVR/output_2/table1_step2_validation_baseline.xlsx",
+        "status": "ok",
+        "issues": []
+      },
+      {
+        "path": "/Users/jiangzixi/Downloads/TAVR/output_2/captions/caption_table1_step2_validation_baseline.xlsx.txt",
+        "status": "ok"
+      },
+      {
+        "key": "table_missing_pattern",
+        "path": "/Users/jiangzixi/Downloads/TAVR/output_2/table_missing_pattern.xlsx",
+        "status": "ok",
+        "issues": []
+      },
+      {
+        "path": "/Users/jiangzixi/Downloads/TAVR/output_2/captions/caption_table_missing_pattern.xlsx.txt",
+        "status": "ok"
+      },
+      {
+        "key": "table_rcs_nonlinearity",
+        "path": "/Users/jiangzixi/Downloads/TAVR/output_2/table_rcs_nonlinearity.xlsx",
+        "status": "ok",
+        "issues": []
+      },
+      {
+        "path": "/Users/jiangzixi/Downloads/TAVR/output_2/captions/caption_table_rcs_nonlinearity.xlsx.txt",
+        "status": "ok"
+      },
+      {
+        "key": "table2_univariate_logistic_dev",
+        "path": "/Users/jiangzixi/Downloads/TAVR/output_2/table2_univariate_logistic_dev.xlsx",
+        "status": "ok",
+        "issues": []
+      },
+      {
+        "path": "/Users/jiangzixi/Downloads/TAVR/output_2/captions/caption_table2_univariate_logistic_dev.xlsx.txt",
+        "status": "ok"
+      },
+      {
+        "key": "table3_LASSO_selected_variables_dev",
+        "path": "/Users/jiangzixi/Downloads/TAVR/output_2/table3_LASSO_selected_variables_dev.xlsx",
+        "status": "ok",
+        "issues": []
+      },
+      {
+        "path": "/Users/jiangzixi/Downloads/TAVR/output_2/captions/caption_table3_LASSO_selected_variables_dev.xlsx.txt",
+        "status": "ok"
+      },
+      {
+        "key": "fig2_LASSO_CV_curve",
+        "path": "/Users/jiangzixi/Downloads/TAVR/output_2/fig2_LASSO_CV_curve.png",
+        "status": "ok",
+        "issues": []
+      },
+      {
+        "path": "/Users/jiangzixi/Downloads/TAVR/output_2/captions/caption_fig2_LASSO_CV_curve.png.txt",
+        "status": "ok"
+      },
+      {
+        "key": "fig3_LASSO_coeff_paths",
+        "path": "/Users/jiangzixi/Downloads/TAVR/output_2/fig3_LASSO_coeff_paths.png",
+        "status": "ok",
+        "issues": []
+      },
+      {
+        "path": "/Users/jiangzixi/Downloads/TAVR/output_2/captions/caption_fig3_LASSO_coeff_paths.png.txt",
+        "status": "ok"
+      },
+      {
+        "key": "table4_final_model_logistic_dev",
+        "path": "/Users/jiangzixi/Downloads/TAVR/output_2/table4_final_model_logistic_dev.xlsx",
+        "status": "ok",
+        "issues": []
+      },
+      {
+        "path": "/Users/jiangzixi/Downloads/TAVR/output_2/captions/caption_table4_final_model_logistic_dev.xlsx.txt",
+        "status": "ok"
+      },
+      {
+        "key": "table_VIF_dev",
+        "path": "/Users/jiangzixi/Downloads/TAVR/output_2/table_VIF_dev.xlsx",
+        "status": "ok",
+        "issues": []
+      },
+      {
+        "path": "/Users/jiangzixi/Downloads/TAVR/output_2/captions/caption_table_VIF_dev.xlsx.txt",
+        "status": "ok"
+      },
+      {
+        "key": "fig4_ROC_final_model_dev",
+        "path": "/Users/jiangzixi/Downloads/TAVR/output_2/fig4_ROC_final_model_dev.png",
+        "status": "ok",
+        "issues": []
+      },
+      {
+        "path": "/Users/jiangzixi/Downloads/TAVR/output_2/captions/caption_fig4_ROC_final_model_dev.png.txt",
+        "status": "ok"
+      },
+      {
+        "key": "fig5_calibration_final_model_dev",
+        "path": "/Users/jiangzixi/Downloads/TAVR/output_2/fig5_calibration_final_model_dev.png",
+        "status": "ok",
+        "issues": []
+      },
+      {
+        "path": "/Users/jiangzixi/Downloads/TAVR/output_2/captions/caption_fig5_calibration_final_model_dev.png.txt",
+        "status": "ok"
+      },
+      {
+        "key": "fig4_ROC_final_model_val",
+        "path": "/Users/jiangzixi/Downloads/TAVR/output_2/fig4_ROC_final_model_val.png",
+        "status": "ok",
+        "issues": []
+      },
+      {
+        "path": "/Users/jiangzixi/Downloads/TAVR/output_2/captions/caption_fig4_ROC_final_model_val.png.txt",
+        "status": "ok"
+      },
+      {
+        "key": "fig5_calibration_final_model_val",
+        "path": "/Users/jiangzixi/Downloads/TAVR/output_2/fig5_calibration_final_model_val.png",
+        "status": "ok",
+        "issues": []
+      },
+      {
+        "path": "/Users/jiangzixi/Downloads/TAVR/output_2/captions/caption_fig5_calibration_final_model_val.png.txt",
+        "status": "ok"
+      },
+      {
+        "key": "fig6_nomogram",
+        "path": "/Users/jiangzixi/Downloads/TAVR/output_2/fig6_nomogram.png",
+        "status": "ok",
+        "issues": []
+      },
+      {
+        "path": "/Users/jiangzixi/Downloads/TAVR/output_2/captions/caption_fig6_nomogram.png.txt",
+        "status": "ok"
+      },
+      {
+        "key": "internal_validation_metrics_dev",
+        "path": "/Users/jiangzixi/Downloads/TAVR/output_2/table5_internal_validation_metrics_dev.json",
+        "status": "ok",
+        "issues": []
+      },
+      {
+        "path": "/Users/jiangzixi/Downloads/TAVR/output_2/captions/caption_table5_internal_validation_metrics_dev.json.txt",
+        "status": "ok"
+      },
+      {
+        "key": "final_model_meta",
+        "path": "/Users/jiangzixi/Downloads/TAVR/output_2/final_model_meta.json",
+        "status": "ok",
+        "issues": []
+      },
+      {
+        "path": "/Users/jiangzixi/Downloads/TAVR/output_2/captions/caption_final_model_meta.json.txt",
+        "status": "ok"
+      },
+      {
+        "key": "table4b_model_auc_compare_val",
+        "path": "/Users/jiangzixi/Downloads/TAVR/output_2/table4b_model_auc_compare_val.xlsx",
+        "status": "ok",
+        "issues": []
+      },
+      {
+        "path": "/Users/jiangzixi/Downloads/TAVR/output_2/captions/caption_table4b_model_auc_compare_val.xlsx.txt",
+        "status": "ok"
+      }
+    ]
+  },
+  {
+    "dir": "/Users/jiangzixi/Downloads/TAVR/output_3",
+    "manifest": "/Users/jiangzixi/Downloads/TAVR/output_3/manifest_step3.json",
+    "files": [
+      {
+        "key": "fig1_forest_AUC",
+        "path": "/Users/jiangzixi/Downloads/TAVR/output_3/fig1_forest_AUC.png",
+        "status": "ok",
+        "issues": []
+      },
+      {
+        "path": "/Users/jiangzixi/Downloads/TAVR/output_3/captions/caption_fig1_forest_AUC.png.txt",
+        "status": "ok"
+      },
+      {
+        "key": "table1_subgroup_AUC",
+        "path": "/Users/jiangzixi/Downloads/TAVR/output_3/table1_subgroup_AUC.xlsx",
+        "status": "ok",
+        "issues": []
+      },
+      {
+        "path": "/Users/jiangzixi/Downloads/TAVR/output_3/captions/caption_table1_subgroup_AUC.xlsx.txt",
+        "status": "ok"
+      },
+      {
+        "key": "fig2_ROC_subgroups",
+        "path": "/Users/jiangzixi/Downloads/TAVR/output_3/fig2_ROC_Non_CKD.png",
+        "status": "ok",
+        "issues": []
+      },
+      {
+        "path": "/Users/jiangzixi/Downloads/TAVR/output_3/captions/caption_fig2_ROC_Non_CKD.png.txt",
+        "status": "ok"
+      },
+      {
+        "key": "fig2_ROC_subgroups",
+        "path": "/Users/jiangzixi/Downloads/TAVR/output_3/fig2_ROC_Age_ge_80.png",
+        "status": "ok",
+        "issues": []
+      },
+      {
+        "path": "/Users/jiangzixi/Downloads/TAVR/output_3/captions/caption_fig2_ROC_Age_ge_80.png.txt",
+        "status": "ok"
+      },
+      {
+        "key": "fig2_ROC_subgroups",
+        "path": "/Users/jiangzixi/Downloads/TAVR/output_3/fig2_ROC_TAV.png",
+        "status": "ok",
+        "issues": []
+      },
+      {
+        "path": "/Users/jiangzixi/Downloads/TAVR/output_3/captions/caption_fig2_ROC_TAV.png.txt",
+        "status": "ok"
+      },
+      {
+        "key": "fig2_ROC_subgroups",
+        "path": "/Users/jiangzixi/Downloads/TAVR/output_3/fig2_ROC_Femoral_Access.png",
+        "status": "ok",
+        "issues": []
+      },
+      {
+        "path": "/Users/jiangzixi/Downloads/TAVR/output_3/captions/caption_fig2_ROC_Femoral_Access.png.txt",
+        "status": "ok"
+      },
+      {
+        "key": "fig2_ROC_subgroups",
+        "path": "/Users/jiangzixi/Downloads/TAVR/output_3/fig2_ROC_LVEF_lt_40pct.png",
+        "status": "ok",
+        "issues": []
+      },
+      {
+        "path": "/Users/jiangzixi/Downloads/TAVR/output_3/captions/caption_fig2_ROC_LVEF_lt_40pct.png.txt",
+        "status": "ok"
+      },
+      {
+        "key": "fig2_ROC_subgroups",
+        "path": "/Users/jiangzixi/Downloads/TAVR/output_3/fig2_ROC_Non_femoral_Access.png",
+        "status": "ok",
+        "issues": []
+      },
+      {
+        "path": "/Users/jiangzixi/Downloads/TAVR/output_3/captions/caption_fig2_ROC_Non_femoral_Access.png.txt",
+        "status": "ok"
+      },
+      {
+        "key": "fig2_ROC_subgroups",
+        "path": "/Users/jiangzixi/Downloads/TAVR/output_3/fig2_ROC_Age_lt_80.png",
+        "status": "ok",
+        "issues": []
+      },
+      {
+        "path": "/Users/jiangzixi/Downloads/TAVR/output_3/captions/caption_fig2_ROC_Age_lt_80.png.txt",
+        "status": "ok"
+      },
+      {
+        "key": "fig2_ROC_subgroups",
+        "path": "/Users/jiangzixi/Downloads/TAVR/output_3/fig2_ROC_Male.png",
+        "status": "ok",
+        "issues": []
+      },
+      {
+        "path": "/Users/jiangzixi/Downloads/TAVR/output_3/captions/caption_fig2_ROC_Male.png.txt",
+        "status": "ok"
+      },
+      {
+        "key": "fig2_ROC_subgroups",
+        "path": "/Users/jiangzixi/Downloads/TAVR/output_3/fig2_ROC_Female.png",
+        "status": "ok",
+        "issues": []
+      },
+      {
+        "path": "/Users/jiangzixi/Downloads/TAVR/output_3/captions/caption_fig2_ROC_Female.png.txt",
+        "status": "ok"
+      },
+      {
+        "key": "fig2_ROC_subgroups",
+        "path": "/Users/jiangzixi/Downloads/TAVR/output_3/fig2_ROC_CKD.png",
+        "status": "ok",
+        "issues": []
+      },
+      {
+        "path": "/Users/jiangzixi/Downloads/TAVR/output_3/captions/caption_fig2_ROC_CKD.png.txt",
+        "status": "ok"
+      },
+      {
+        "key": "fig2_ROC_subgroups",
+        "path": "/Users/jiangzixi/Downloads/TAVR/output_3/fig2_ROC_LVEF_ge_40pct.png",
+        "status": "ok",
+        "issues": []
+      },
+      {
+        "path": "/Users/jiangzixi/Downloads/TAVR/output_3/captions/caption_fig2_ROC_LVEF_ge_40pct.png.txt",
+        "status": "ok"
+      },
+      {
+        "key": "fig2_ROC_subgroups",
+        "path": "/Users/jiangzixi/Downloads/TAVR/output_3/fig2_ROC_BAV.png",
+        "status": "ok",
+        "issues": []
+      },
+      {
+        "path": "/Users/jiangzixi/Downloads/TAVR/output_3/captions/caption_fig2_ROC_BAV.png.txt",
+        "status": "ok"
+      },
+      {
+        "key": "fig2b_calibration_subgroups",
+        "path": "/Users/jiangzixi/Downloads/TAVR/output_3/fig2b_calibration_Female.png",
+        "status": "ok",
+        "issues": []
+      },
+      {
+        "path": "/Users/jiangzixi/Downloads/TAVR/output_3/captions/caption_fig2b_calibration_Female.png.txt",
+        "status": "ok"
+      },
+      {
+        "key": "fig2b_calibration_subgroups",
+        "path": "/Users/jiangzixi/Downloads/TAVR/output_3/fig2b_calibration_Age_lt_80.png",
+        "status": "ok",
+        "issues": []
+      },
+      {
+        "path": "/Users/jiangzixi/Downloads/TAVR/output_3/captions/caption_fig2b_calibration_Age_lt_80.png.txt",
+        "status": "ok"
+      },
+      {
+        "key": "fig2b_calibration_subgroups",
+        "path": "/Users/jiangzixi/Downloads/TAVR/output_3/fig2b_calibration_Non_femoral_Access.png",
+        "status": "ok",
+        "issues": []
+      },
+      {
+        "path": "/Users/jiangzixi/Downloads/TAVR/output_3/captions/caption_fig2b_calibration_Non_femoral_Access.png.txt",
+        "status": "ok"
+      },
+      {
+        "key": "fig2b_calibration_subgroups",
+        "path": "/Users/jiangzixi/Downloads/TAVR/output_3/fig2b_calibration_Non_CKD.png",
+        "status": "ok",
+        "issues": []
+      },
+      {
+        "path": "/Users/jiangzixi/Downloads/TAVR/output_3/captions/caption_fig2b_calibration_Non_CKD.png.txt",
+        "status": "ok"
+      },
+      {
+        "key": "fig2b_calibration_subgroups",
+        "path": "/Users/jiangzixi/Downloads/TAVR/output_3/fig2b_calibration_TAV.png",
+        "status": "ok",
+        "issues": []
+      },
+      {
+        "path": "/Users/jiangzixi/Downloads/TAVR/output_3/captions/caption_fig2b_calibration_TAV.png.txt",
+        "status": "ok"
+      },
+      {
+        "key": "fig2b_calibration_subgroups",
+        "path": "/Users/jiangzixi/Downloads/TAVR/output_3/fig2b_calibration_Age_ge_80.png",
+        "status": "ok",
+        "issues": []
+      },
+      {
+        "path": "/Users/jiangzixi/Downloads/TAVR/output_3/captions/caption_fig2b_calibration_Age_ge_80.png.txt",
+        "status": "ok"
+      },
+      {
+        "key": "fig2b_calibration_subgroups",
+        "path": "/Users/jiangzixi/Downloads/TAVR/output_3/fig2b_calibration_Femoral_Access.png",
+        "status": "ok",
+        "issues": []
+      },
+      {
+        "path": "/Users/jiangzixi/Downloads/TAVR/output_3/captions/caption_fig2b_calibration_Femoral_Access.png.txt",
+        "status": "ok"
+      },
+      {
+        "key": "fig2b_calibration_subgroups",
+        "path": "/Users/jiangzixi/Downloads/TAVR/output_3/fig2b_calibration_LVEF_ge_40pct.png",
+        "status": "ok",
+        "issues": []
+      },
+      {
+        "path": "/Users/jiangzixi/Downloads/TAVR/output_3/captions/caption_fig2b_calibration_LVEF_ge_40pct.png.txt",
+        "status": "ok"
+      },
+      {
+        "key": "fig2b_calibration_subgroups",
+        "path": "/Users/jiangzixi/Downloads/TAVR/output_3/fig2b_calibration_LVEF_lt_40pct.png",
+        "status": "ok",
+        "issues": []
+      },
+      {
+        "path": "/Users/jiangzixi/Downloads/TAVR/output_3/captions/caption_fig2b_calibration_LVEF_lt_40pct.png.txt",
+        "status": "ok"
+      },
+      {
+        "key": "fig2b_calibration_subgroups",
+        "path": "/Users/jiangzixi/Downloads/TAVR/output_3/fig2b_calibration_Male.png",
+        "status": "ok",
+        "issues": []
+      },
+      {
+        "path": "/Users/jiangzixi/Downloads/TAVR/output_3/captions/caption_fig2b_calibration_Male.png.txt",
+        "status": "ok"
+      },
+      {
+        "key": "fig2b_calibration_subgroups",
+        "path": "/Users/jiangzixi/Downloads/TAVR/output_3/fig2b_calibration_BAV.png",
+        "status": "ok",
+        "issues": []
+      },
+      {
+        "path": "/Users/jiangzixi/Downloads/TAVR/output_3/captions/caption_fig2b_calibration_BAV.png.txt",
+        "status": "ok"
+      },
+      {
+        "key": "fig2b_calibration_subgroups",
+        "path": "/Users/jiangzixi/Downloads/TAVR/output_3/fig2b_calibration_CKD.png",
+        "status": "ok",
+        "issues": []
+      },
+      {
+        "path": "/Users/jiangzixi/Downloads/TAVR/output_3/captions/caption_fig2b_calibration_CKD.png.txt",
+        "status": "ok"
+      },
+      {
+        "key": "table3_1y_performance",
+        "path": "/Users/jiangzixi/Downloads/TAVR/output_3/table3_1y_performance.xlsx",
+        "status": "ok",
+        "issues": []
+      },
+      {
+        "path": "/Users/jiangzixi/Downloads/TAVR/output_3/captions/caption_table3_1y_performance.xlsx.txt",
+        "status": "ok"
+      },
+      {
+        "key": "fig3_KM_1y_overall",
+        "path": "/Users/jiangzixi/Downloads/TAVR/output_3/fig3_KM_1y_overall.png",
+        "status": "ok",
+        "issues": []
+      },
+      {
+        "path": "/Users/jiangzixi/Downloads/TAVR/output_3/captions/caption_fig3_KM_1y_overall.png.txt",
+        "status": "ok"
+      },
+      {
+        "key": "fig4_KM_subgroups_1y",
+        "path": "/Users/jiangzixi/Downloads/TAVR/output_3/fig4_KM_subgroups_1y.png",
+        "status": "ok",
+        "issues": []
+      },
+      {
+        "path": "/Users/jiangzixi/Downloads/TAVR/output_3/captions/caption_fig4_KM_subgroups_1y.png.txt",
+        "status": "ok"
+      },
+      {
+        "key": "table4_subgroup_1y_death_rate_tertile",
+        "path": "/Users/jiangzixi/Downloads/TAVR/output_3/table4_subgroup_1y_death_rate_tertile.xlsx",
+        "status": "ok",
+        "issues": []
+      },
+      {
+        "path": "/Users/jiangzixi/Downloads/TAVR/output_3/captions/caption_table4_subgroup_1y_death_rate_tertile.xlsx.txt",
+        "status": "ok"
+      },
+      {
+        "key": "table4_subgroup_1y_cindex",
+        "path": "/Users/jiangzixi/Downloads/TAVR/output_3/table4_subgroup_1y_cindex.xlsx",
+        "status": "ok",
+        "issues": []
+      },
+      {
+        "path": "/Users/jiangzixi/Downloads/TAVR/output_3/captions/caption_table4_subgroup_1y_cindex.xlsx.txt",
+        "status": "ok"
+      },
+      {
+        "key": "fig4_forest_1y_cindex",
+        "path": "/Users/jiangzixi/Downloads/TAVR/output_3/fig4_forest_1y_cindex.png",
+        "status": "ok",
+        "issues": []
+      },
+      {
+        "path": "/Users/jiangzixi/Downloads/TAVR/output_3/captions/caption_fig4_forest_1y_cindex.png.txt",
+        "status": "ok"
+      }
+    ]
+  }
+]
