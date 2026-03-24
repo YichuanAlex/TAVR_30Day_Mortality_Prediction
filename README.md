@@ -293,7 +293,7 @@ python run_step3.py
 ```bibtex
 @misc{jiang2026tavr,
   title={经导管主动脉瓣置换术后 30 天死亡预测模型的开发与验证},
-  author={姜，子溪},
+  author={江，子曦},
   year={2026},
   note={GitHub 仓库：https://github.com/YichuanAlex/TAVR}
 }
@@ -320,7 +320,7 @@ This project is licensed under the MIT License - see the LICENSE file for detail
 - **GitHub**: https://github.com/YichuanAlex
 
 **中文:**
-- **作者**: 姜子溪 (YichuanAlex)
+- **作者**: 江子曦 (YichuanAlex)
 - **邮箱**: jiangzixi1527435659@gmail.com
 - **领英**: https://www.linkedin.com/in/zixijiang/
 - **GitHub**: https://github.com/YichuanAlex
